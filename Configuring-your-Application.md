@@ -1,4 +1,4 @@
-Configuring your application is simple. This guide assumes you have an application to which you are adding the QWASI iOS SDK. For an example application, see the iOS [AcmePush](portal#doc?ios-acmepush-example) example.
+Configuring your application is simple. This guide assumes you have an application to which you are adding the QWASI iOS SDK. For an example application, see the iOS [AcmePush](https://github.com/qwasi/ios-library/tree/master/Example) example.
 
 ### Requirements
 

@@ -1,4 +1,4 @@
-Configuring your application is simple. This guide assumes you have an application to which you are adding the QWASI iOS SDK. For an example application, see the iOS [AcmePush](https://github.com/qwasi/ios-library/tree/master/Example) example.
+Configuring your application is simple. This guide assumes you have an application to which you are adding the QWASI iOS SDK. For an example application, download and run the iOS [AcmePush](https://github.com/qwasi/ios-library/tree/master/Example) example.
 
 ### Requirements
 
@@ -15,7 +15,7 @@ This guide assumes you have knowledge of programming languages, _xCode_ with the
 
 ### Step 1 - Install Cocoapods
 
-/1. Download and install cocoapods from the Terminal using the following command:
+ 1. Download and install cocoapods from the Terminal using the following command:
 
 ```
 $ gem install cocoapods
@@ -23,13 +23,13 @@ $ gem install cocoapods
 
 _Note: This may require administrative permission on your computer_
 
-/2.  Create a podfile for your project by navigating to your project directory and using the following command:
+ 2.  Create a podfile for your project by navigating to your project directory and using the following command:
 
 ```
 $ pod init
 ```
 
-/3.  Open the Podfile in the text editor of your choice and add the Qwasi dependency.
+ 3.  Open the Podfile in the text editor of your choice and add the Qwasi dependency.
 
 ```cocoapod
 platform :ios, '8.0'
@@ -45,13 +45,13 @@ end
 
 _Note: This podfile is for cocoapods version 1.0.0_
 
-/4. Update the cocoapod using the following command from the project directory:
+ 4. Update the cocoapod using the following command from the project directory:
 
 ```
 $ pod update
 ```
 
-/5. Reopen your project using the newly created <YourProjectName>.xcodeproj
+ 5. Reopen your project using the newly created <YourProjectName>.xcodeproj
 
 <br>![Step_5](https://raw.githubusercontent.com/qwasi/ios-library/Step_1.5.png)
 
